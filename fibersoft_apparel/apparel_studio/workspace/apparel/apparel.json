@@ -1,0 +1,107 @@
+{
+ "doctype": "Workspace",
+ "name": "Apparel",
+ "label": "Apparel",
+ "title": "Apparel",
+ "module": "Apparel Studio",
+ "public": 1,
+ "is_hidden": 0,
+ "icon": "image-view",
+ "indicator_color": "",
+ "sequence_id": 30,
+ "for_user": "",
+ "parent_page": "",
+ "restrict_to_domain": "",
+ "hide_custom": 0,
+ "owner": "Administrator",
+ "modified_by": "Administrator",
+ "creation": "2026-12-07 18:00:00.000000",
+ "modified": "2026-12-07 18:00:00.000000",
+ "idx": 0,
+ "docstatus": 0,
+ "charts": [],
+ "number_cards": [],
+ "quick_lists": [],
+ "custom_blocks": [],
+ "roles": [],
+ "shortcuts": [
+  {
+   "label": "Open Apparel Studio",
+   "type": "Page",
+   "link_to": "apparel-studio",
+   "color": "Purple",
+   "doc_view": ""
+  },
+  {
+   "label": "Designs",
+   "type": "DocType",
+   "link_to": "Apparel Design",
+   "color": "Blue",
+   "doc_view": "Image",
+   "stats_filter": "[]"
+  },
+  {
+   "label": "Templates",
+   "type": "DocType",
+   "link_to": "Apparel Design",
+   "color": "Pink",
+   "doc_view": "Image",
+   "stats_filter": "[[\"Apparel Design\",\"is_template\",\"=\",1]]"
+  },
+  {
+   "label": "Artwork Library",
+   "type": "DocType",
+   "link_to": "Apparel Asset",
+   "color": "Green",
+   "doc_view": "Image"
+  },
+  {
+   "label": "Settings",
+   "type": "DocType",
+   "link_to": "Apparel Studio Settings",
+   "color": "Grey",
+   "doc_view": ""
+  }
+ ],
+ "links": [
+  {
+   "type": "Card Break",
+   "label": "Designs",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 3,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Apparel Design",
+   "link_type": "DocType",
+   "link_to": "Apparel Design",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 1,
+   "link_count": 0
+  },
+  {
+   "type": "Link",
+   "label": "Apparel Asset",
+   "link_type": "DocType",
+   "link_to": "Apparel Asset",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "link_count": 0
+  },
+  {
+   "type": "Link",
+   "label": "Apparel Studio Settings",
+   "link_type": "DocType",
+   "link_to": "Apparel Studio Settings",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "link_count": 0
+  }
+ ],
+ "content": "[{\"id\": \"h1\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Apparel</b></span>\", \"col\": 12}}, {\"id\": \"s1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Open Apparel Studio\", \"col\": 4}}, {\"id\": \"s2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Designs\", \"col\": 4}}, {\"id\": \"s3\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Templates\", \"col\": 4}}, {\"id\": \"s4\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Artwork Library\", \"col\": 4}}, {\"id\": \"s5\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Settings\", \"col\": 4}}, {\"id\": \"sp\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"c1\", \"type\": \"card\", \"data\": {\"card_name\": \"Designs\", \"col\": 4}}]"
+}

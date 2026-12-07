@@ -1,0 +1,332 @@
+{
+ "actions": [],
+ "autoname": "format:AD-{YYYY}-{#####}",
+ "creation": "2026-12-07 15:00:00.000000",
+ "custom": 0,
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "t_main",
+  "title",
+  "status",
+  "garment_summary",
+  "figure",
+  "cb1",
+  "customer",
+  "item",
+  "reference_doctype",
+  "reference_name",
+  "cb2",
+  "is_template",
+  "template_category",
+  "season",
+  "open_studio",
+  "s_img",
+  "front_image",
+  "cb3",
+  "back_image",
+  "cb4",
+  "sheet_image",
+  "s_prod",
+  "fabric",
+  "gsm",
+  "cb5",
+  "colours",
+  "print_methods",
+  "s_sizes",
+  "sizes",
+  "total_qty",
+  "s_notes",
+  "notes",
+  "t_data",
+  "design_json",
+  "revision"
+ ],
+ "fields": [
+  {
+   "fieldname": "t_main",
+   "fieldtype": "Tab Break",
+   "idx": 1,
+   "label": "Design"
+  },
+  {
+   "fieldname": "title",
+   "fieldtype": "Data",
+   "idx": 2,
+   "in_list_view": 1,
+   "label": "Design Title",
+   "reqd": 1
+  },
+  {
+   "default": "Draft",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "idx": 3,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Status",
+   "options": "Draft\nIn Review\nApproved\nIn Production\nArchived"
+  },
+  {
+   "fieldname": "garment_summary",
+   "fieldtype": "Data",
+   "idx": 4,
+   "in_list_view": 1,
+   "label": "Garments",
+   "read_only": 1
+  },
+  {
+   "default": "Men",
+   "fieldname": "figure",
+   "fieldtype": "Select",
+   "idx": 5,
+   "in_standard_filter": 1,
+   "label": "Figure",
+   "options": "Men\nWomen\nBoys\nGirls\nBaby"
+  },
+  {
+   "fieldname": "cb1",
+   "fieldtype": "Column Break",
+   "idx": 6
+  },
+  {
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "idx": 7,
+   "in_standard_filter": 1,
+   "label": "Customer",
+   "options": "Customer"
+  },
+  {
+   "fieldname": "item",
+   "fieldtype": "Link",
+   "idx": 8,
+   "label": "Item",
+   "options": "Item"
+  },
+  {
+   "fieldname": "reference_doctype",
+   "fieldtype": "Link",
+   "idx": 9,
+   "label": "Linked Document Type",
+   "options": "DocType"
+  },
+  {
+   "fieldname": "reference_name",
+   "fieldtype": "Dynamic Link",
+   "idx": 10,
+   "label": "Linked Document",
+   "options": "reference_doctype"
+  },
+  {
+   "fieldname": "cb2",
+   "fieldtype": "Column Break",
+   "idx": 11
+  },
+  {
+   "fieldname": "is_template",
+   "fieldtype": "Check",
+   "idx": 12,
+   "in_standard_filter": 1,
+   "label": "Use as template"
+  },
+  {
+   "depends_on": "is_template",
+   "fieldname": "template_category",
+   "fieldtype": "Data",
+   "idx": 13,
+   "label": "Template category"
+  },
+  {
+   "fieldname": "season",
+   "fieldtype": "Data",
+   "idx": 14,
+   "label": "Season / Collection"
+  },
+  {
+   "fieldname": "open_studio",
+   "fieldtype": "Button",
+   "idx": 15,
+   "label": "Open in Studio"
+  },
+  {
+   "fieldname": "s_img",
+   "fieldtype": "Section Break",
+   "idx": 16,
+   "label": "Mockups"
+  },
+  {
+   "fieldname": "front_image",
+   "fieldtype": "Attach Image",
+   "idx": 17,
+   "label": "Front"
+  },
+  {
+   "fieldname": "cb3",
+   "fieldtype": "Column Break",
+   "idx": 18
+  },
+  {
+   "fieldname": "back_image",
+   "fieldtype": "Attach Image",
+   "idx": 19,
+   "label": "Back"
+  },
+  {
+   "fieldname": "cb4",
+   "fieldtype": "Column Break",
+   "idx": 20
+  },
+  {
+   "fieldname": "sheet_image",
+   "fieldtype": "Attach Image",
+   "idx": 21,
+   "label": "Presentation sheet"
+  },
+  {
+   "fieldname": "s_prod",
+   "fieldtype": "Section Break",
+   "idx": 22,
+   "label": "Production"
+  },
+  {
+   "fieldname": "fabric",
+   "fieldtype": "Data",
+   "idx": 23,
+   "label": "Fabric / composition"
+  },
+  {
+   "fieldname": "gsm",
+   "fieldtype": "Int",
+   "idx": 24,
+   "label": "GSM"
+  },
+  {
+   "fieldname": "cb5",
+   "fieldtype": "Column Break",
+   "idx": 25
+  },
+  {
+   "fieldname": "colours",
+   "fieldtype": "Small Text",
+   "idx": 26,
+   "label": "Colours used",
+   "read_only": 1
+  },
+  {
+   "fieldname": "print_methods",
+   "fieldtype": "Small Text",
+   "idx": 27,
+   "label": "Decoration methods",
+   "read_only": 1
+  },
+  {
+   "fieldname": "s_sizes",
+   "fieldtype": "Section Break",
+   "idx": 28,
+   "label": "Size breakdown"
+  },
+  {
+   "fieldname": "sizes",
+   "fieldtype": "Table",
+   "idx": 29,
+   "label": "Sizes",
+   "options": "Apparel Design Size"
+  },
+  {
+   "fieldname": "total_qty",
+   "fieldtype": "Int",
+   "idx": 30,
+   "label": "Total quantity",
+   "read_only": 1
+  },
+  {
+   "fieldname": "s_notes",
+   "fieldtype": "Section Break",
+   "idx": 31,
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Text Editor",
+   "idx": 32,
+   "label": "Notes"
+  },
+  {
+   "fieldname": "t_data",
+   "fieldtype": "Tab Break",
+   "idx": 33,
+   "label": "Design data"
+  },
+  {
+   "fieldname": "design_json",
+   "fieldtype": "Long Text",
+   "idx": 34,
+   "label": "Design data",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "revision",
+   "fieldtype": "Int",
+   "idx": 35,
+   "label": "Revision",
+   "read_only": 1
+  }
+ ],
+ "image_field": "front_image",
+ "links": [],
+ "modified": "2026-12-07 15:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Apparel Studio",
+ "name": "Apparel Design",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Apparel Designer",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Sales User",
+   "write": 1
+  },
+  {
+   "export": 0,
+   "print": 1,
+   "read": 1,
+   "report": 0,
+   "role": "Stock User"
+  }
+ ],
+ "row_format": "Dynamic",
+ "search_fields": "title,customer,garment_summary",
+ "show_title_field_in_link": 1,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "title",
+ "track_changes": 1
+}

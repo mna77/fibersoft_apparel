@@ -1,0 +1,116 @@
+{
+ "actions": [],
+ "creation": "2026-12-07 15:00:00.000000",
+ "custom": 0,
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "company_name",
+  "company_logo",
+  "cb1",
+  "default_figure",
+  "default_tone",
+  "measure_unit",
+  "s2",
+  "watermark_text",
+  "attach_doctypes"
+ ],
+ "fields": [
+  {
+   "fieldname": "company_name",
+   "fieldtype": "Data",
+   "idx": 1,
+   "label": "Name on tech packs"
+  },
+  {
+   "fieldname": "company_logo",
+   "fieldtype": "Attach Image",
+   "idx": 2,
+   "label": "Logo on tech packs"
+  },
+  {
+   "fieldname": "cb1",
+   "fieldtype": "Column Break",
+   "idx": 3
+  },
+  {
+   "default": "Men",
+   "fieldname": "default_figure",
+   "fieldtype": "Select",
+   "idx": 4,
+   "label": "Default Figure",
+   "options": "Men\nWomen\nBoys\nGirls\nBaby"
+  },
+  {
+   "default": "white",
+   "fieldname": "default_tone",
+   "fieldtype": "Select",
+   "idx": 5,
+   "label": "Default mannequin tone",
+   "options": "white\nstone\ngrey\nblack\nskin1\nskin2\nskin3\nskin4\nskin5\nwood"
+  },
+  {
+   "default": "cm",
+   "fieldname": "measure_unit",
+   "fieldtype": "Select",
+   "idx": 6,
+   "label": "Measure Unit",
+   "options": "cm\ninch"
+  },
+  {
+   "fieldname": "s2",
+   "fieldtype": "Section Break",
+   "idx": 7,
+   "label": "Sharing"
+  },
+  {
+   "description": "Leave empty for no watermark",
+   "fieldname": "watermark_text",
+   "fieldtype": "Data",
+   "idx": 8,
+   "label": "Watermark on exported images"
+  },
+  {
+   "default": "Sales Order\nQuotation\nItem\nCustomer\nLead\nOpportunity\nSales Invoice\nWork Order\nBOM\nProject",
+   "fieldname": "attach_doctypes",
+   "fieldtype": "Small Text",
+   "idx": 9,
+   "label": "Show the Mockup button on"
+  }
+ ],
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-12-07 15:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Apparel Studio",
+ "name": "Apparel Studio Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Apparel Designer",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}
